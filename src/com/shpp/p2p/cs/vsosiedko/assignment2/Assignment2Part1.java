@@ -1,9 +1,13 @@
 package com.shpp.p2p.cs.vsosiedko.assignment2;
 
 import com.shpp.cs.a.console.TextProgram;
+
 import java.util.InputMismatchException;
 
-public class Assignment2Part1 extends TextProgram{
+/**
+ * This program solves a quadratic equation. It takes value for the variables from the user. It also checks that the variable "a" is not equal to 0.
+ */
+public class Assignment2Part1 extends TextProgram {
     @Override
     public void run() {
         // I am using a try-catch construct to handle errors in case the user enters the wrong data type.
@@ -15,14 +19,14 @@ public class Assignment2Part1 extends TextProgram{
             double b = readDouble("Please enter b: ");
             double c = readDouble("Please enter c: ");
             calculateRootsQuadraticEquation(a, b, c);
-        } catch (InputMismatchException e){
+        } catch (InputMismatchException e) {
             println("You enter not number, please update program!");
         }
     }
 
     // Method for solving a quadratic equation.
     private void calculateRootsQuadraticEquation(double a, double b, double c) {
-        double discriminant = calculateDiscriminant(a,b,c);
+        double discriminant = calculateDiscriminant(a, b, c);
         double x;
         double x1;
         double x2;
@@ -43,5 +47,4 @@ public class Assignment2Part1 extends TextProgram{
     private double calculateDiscriminant(double a, double b, double c) {
         return Math.pow(b, 2) - 4 * a * c;
     }
-
 }
