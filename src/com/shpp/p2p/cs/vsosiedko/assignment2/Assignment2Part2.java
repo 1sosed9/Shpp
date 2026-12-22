@@ -18,7 +18,7 @@ public class Assignment2Part2 extends Assignment2ext {
         createCirclesAtTheCornersOfCanvas();
         createWhiteRectWhichSuperimposedOnCircles();
     }
-    // It creates a white rectangle that is overlaid on the circles. The dimensions of the rectangle are determined relative to the size of the canvas and the size of the circles. If we change the size of the circles in the constants, the rectangle will automatically adjust its own size.
+    /* It creates a white rectangle that is overlaid on the circles. The dimensions of the rectangle are determined relative to the size of the canvas and the size of the circles. If we change the size of the circles in the constants, the rectangle will automatically adjust its own size. */
     private void createWhiteRectWhichSuperimposedOnCircles() {
         final double rectWidth = getWidth() - CIRCLE_DIAMETER;
         final double rectHeight = getHeight() - CIRCLE_DIAMETER;
@@ -26,7 +26,7 @@ public class Assignment2Part2 extends Assignment2ext {
 
     }
 
-    // Creates 4 circles at the corners of the canvas. Within the loops, the positions of the circles are determined by multiplying the counter by the canvas width and height, minus the diameter of the circle.
+    /* Creates 4 circles at the corners of the canvas. Within the loops, the positions of the circles are determined by multiplying the counter by the canvas width and height, minus the diameter of the circle. */
     private void createCirclesAtTheCornersOfCanvas() {
         for (int y = 0; y < 2; y++) {
             for (int x = 0; x < 2; x++) {

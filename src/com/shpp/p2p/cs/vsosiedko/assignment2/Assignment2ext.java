@@ -17,6 +17,15 @@ public class Assignment2ext extends WindowProgram {
         return circle;
     }
 
+    protected GOval createOval(double x, double y, double width, double height, Color color, Color fillColor) {
+        GOval oval = new GOval(x, y, width, height);
+        oval.setColor(color);
+        oval.setFillColor(fillColor);
+        oval.setFilled(true);
+        add(oval);
+        return oval;
+    }
+
     protected GRect createRect(double x, double y, double width, double height, Color color, Color fillColor) {
         GRect rect = new GRect(x, y, width, height);
         rect.setColor(color);
