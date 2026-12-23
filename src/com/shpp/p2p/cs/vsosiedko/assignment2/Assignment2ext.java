@@ -1,5 +1,6 @@
 package com.shpp.p2p.cs.vsosiedko.assignment2;
 
+import acm.graphics.GLabel;
 import acm.graphics.GOval;
 import acm.graphics.GRect;
 import com.shpp.cs.a.graphics.WindowProgram;
@@ -24,6 +25,12 @@ public class Assignment2ext extends WindowProgram {
         oval.setFilled(true);
         add(oval);
         return oval;
+    }
+
+    protected GLabel createLabel(String s) {
+        GLabel label = new GLabel(s);
+        add(label);
+        return label;
     }
 
     protected GRect createRect(double x, double y, double width, double height, Color color, Color fillColor) {

@@ -41,13 +41,13 @@ public class Assignment2Part3 extends Assignment2ext {
         drawPaw(180, 70);
     }
 
-
+    /* Creates a two-dimensional array containing the size and position values for the limb elements. It then iterates through the array, creating a limb element with the specified values during each iteration. */
     void drawPaw(double x, double y) {
         double[][] pawCoordinatesAndSize = {
-            {FIRST_TOE_OFFSET_X, FIRST_TOE_OFFSET_Y, TOE_WIDTH, TOE_HEIGHT},
-            {SECOND_TOE_OFFSET_X, SECOND_TOE_OFFSET_Y, TOE_WIDTH, TOE_HEIGHT},
-            {THIRD_TOE_OFFSET_X, THIRD_TOE_OFFSET_Y, TOE_WIDTH, TOE_HEIGHT},
-            {HEEL_OFFSET_X, HEEL_OFFSET_Y, HEEL_WIDTH, HEEL_HEIGHT}
+                {FIRST_TOE_OFFSET_X, FIRST_TOE_OFFSET_Y, TOE_WIDTH, TOE_HEIGHT},
+                {SECOND_TOE_OFFSET_X, SECOND_TOE_OFFSET_Y, TOE_WIDTH, TOE_HEIGHT},
+                {THIRD_TOE_OFFSET_X, THIRD_TOE_OFFSET_Y, TOE_WIDTH, TOE_HEIGHT},
+                {HEEL_OFFSET_X, HEEL_OFFSET_Y, HEEL_WIDTH, HEEL_HEIGHT}
         };
         for (double[] value : pawCoordinatesAndSize) {
             createOval(value[0] + x, value[1] + y, value[2], value[3], Color.BLACK, Color.BLACK);
