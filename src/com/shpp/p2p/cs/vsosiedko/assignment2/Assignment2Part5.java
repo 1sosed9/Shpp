@@ -14,7 +14,7 @@ public class Assignment2Part5 extends Assignment2ext {
     private static final double BOX_SIZE = 40;
 
     /* The horizontal and vertical spacing between the boxes. */
-    private static final double BOX_SPACING = 10;
+    private static final double BOX_SPACING = 1;
 
     @Override
     public void run() {
@@ -40,6 +40,6 @@ public class Assignment2Part5 extends Assignment2ext {
 
     // Calculates middle position of window for the matrix.
     private double calculateTheInitialPositionBox(int count, double widthOrHeightWindow, double widthOrHeightMatrix) {
-        return ((count * (BOX_SIZE + BOX_SPACING)) + widthOrHeightWindow / 2) - (widthOrHeightMatrix / 2);
+        return ((count * (BOX_SIZE + BOX_SPACING + 1)) + widthOrHeightWindow / 2) - (widthOrHeightMatrix / 2);
     }
 }
