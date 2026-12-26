@@ -3,11 +3,11 @@ package com.shpp.p2p.cs.vsosiedko.assignment2;
 import java.awt.*;
 
 public class RobotFace extends Assignment2ext {
-    private static final int HEAD_WIDTH = 100;
-    private static final int HEAD_HEIGHT = 100;
+    private static final int HEAD_WIDTH = 150;
+    private static final int HEAD_HEIGHT = 250;
     private static final int EYE_RADIUS = 10;
-    private static final int MOUTH_WIDTH = 30;
-    private static final int MOUTH_HEIGHT = 10;
+    private static final int MOUTH_WIDTH = 60;
+    private static final int MOUTH_HEIGHT = 20;
 
     double headPositionX;
     double headPositionY;
@@ -34,9 +34,8 @@ public class RobotFace extends Assignment2ext {
     }
 
     private void createEyes() {
-        for (int i = 0; i < 2; i++) {
-            createCircle((getHeadPositionX() + oneFourthOfTheHeadWidth) + (i * (oneFourthOfTheHeadWidth * 2)), getHeadPositionY() + oneFourthOfTheHeadHeight, EYE_RADIUS * 2, Color.BLACK, Color.BLACK);
-        }
+        createCircle(getHeadPositionX() + oneFourthOfTheHeadWidth - EYE_RADIUS, getHeadPositionY() + oneFourthOfTheHeadHeight - EYE_RADIUS, EYE_RADIUS * 2, Color.BLACK, Color.BLACK);
+        createCircle(getHeadPositionX() + (3 * oneFourthOfTheHeadWidth - EYE_RADIUS), getHeadPositionY() + oneFourthOfTheHeadHeight - EYE_RADIUS, EYE_RADIUS * 2, Color.BLACK, Color.BLACK);
     }
 
     private void createHead() {
