@@ -14,7 +14,7 @@ public class Assignment2Part5 extends Assignment2ext {
     private static final double BOX_SIZE = 40;
 
     /* The horizontal and vertical spacing between the boxes. */
-    private static final double BOX_SPACING = 1;
+    private static final double BOX_SPACING = 10;
 
     @Override
     public void run() {
