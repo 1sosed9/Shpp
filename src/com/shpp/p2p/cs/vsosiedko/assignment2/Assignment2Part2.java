@@ -30,8 +30,8 @@ public class Assignment2Part2 extends Assignment2ext {
     /* Creates 4 circles at the corners of the canvas. Within the loops, the positions of the circles are determined by multiplying the counter by the canvas width and height, minus the diameter of the circle. */
     private void createCirclesAtTheCornersOfCanvas() {
         for (int x = 0; x < 2; x++) {
-                createCircle((getWidth() - CIRCLE_DIAMETER) * x, 0, CIRCLE_DIAMETER, Color.BLACK, Color.BLACK);
-            }
+            createCircle((getWidth() - CIRCLE_DIAMETER) * x, 0, CIRCLE_DIAMETER, Color.BLACK, Color.BLACK);
+        }
         for (int y = 0; y < 2; y++) {
             createCircle((getWidth() - CIRCLE_DIAMETER) * y, getHeight() - CIRCLE_DIAMETER, CIRCLE_DIAMETER, Color.BLACK, Color.BLACK);
         }
