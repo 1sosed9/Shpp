@@ -35,7 +35,7 @@ public class RobotFace extends Assignment2ext {
 
     private void createEyes() {
         createCircle(getHeadPositionX() + oneFourthOfTheHeadWidth - EYE_RADIUS, getHeadPositionY() + oneFourthOfTheHeadHeight - EYE_RADIUS, EYE_RADIUS * 2, Color.BLACK, Color.BLACK);
-        createCircle(getHeadPositionX() + (3 * oneFourthOfTheHeadWidth - EYE_RADIUS), getHeadPositionY() + oneFourthOfTheHeadHeight - EYE_RADIUS, EYE_RADIUS * 2, Color.BLACK, Color.BLACK);
+        createCircle(getHeadPositionX() + HEAD_WIDTH - oneFourthOfTheHeadWidth - EYE_RADIUS, getHeadPositionY() + oneFourthOfTheHeadHeight - EYE_RADIUS, EYE_RADIUS * 2, Color.BLACK, Color.BLACK);
     }
 
     private void createHead() {
