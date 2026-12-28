@@ -24,7 +24,9 @@ public class Assignment2Part1 extends TextProgram {
         }
     }
 
-    // Method for solving a quadratic equation.
+    /**
+     * Method for solving a quadratic equation.
+     */
     private void calculateRootsQuadraticEquation(double a, double b, double c) {
         double discriminant = calculateDiscriminant(a, b, c);
         double x;
@@ -37,13 +39,18 @@ public class Assignment2Part1 extends TextProgram {
             println("There are two roots: " + x1 + " and " + x2);
         } else if (discriminant == 0) {
             x = (-b) / (2 * a);
+            if (x == -0) {
+                x = 0;
+            }
             println("There is one root: " + x);
         } else {
             println("There are no real roots");
         }
     }
 
-    // Calculate discriminant by formula.
+    /**
+     * Calculate discriminant by formula.
+     */
     private double calculateDiscriminant(double a, double b, double c) {
         return Math.pow(b, 2) - 4 * a * c;
     }

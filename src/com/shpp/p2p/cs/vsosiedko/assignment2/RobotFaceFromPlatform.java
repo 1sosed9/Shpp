@@ -1,4 +1,5 @@
 package com.shpp.p2p.cs.vsosiedko.assignment2;
+
 import acm.graphics.*;
 import com.shpp.p2p.cs.vsosiedko.assignment2.Assignment2ext;
 
@@ -42,13 +43,13 @@ public class RobotFaceFromPlatform extends Assignment2ext {
     /**
      * Draws a rectangle with the indicated properties.
      *
-     * @param x The x coordinate of the upper-left corner of the rectangle.
-     * @param y The y coordinate of the upper-left corner of the rectangle.
-     * @param width The width of the rectangle.
+     * @param x      The x coordinate of the upper-left corner of the rectangle.
+     * @param y      The y coordinate of the upper-left corner of the rectangle.
+     * @param width  The width of the rectangle.
      * @param height The height of the rectangle.
-     * @param color The color to use for the rectangle.
+     * @param color  The color to use for the rectangle.
      */
-    private void drawRectangle(double x, double y, double width, double height,	Color color) {
+    private void drawRectangle(double x, double y, double width, double height, Color color) {
         GRect rect = new GRect(x, y, width, height);
         rect.setFilled(true);
         rect.setColor(color);
@@ -60,8 +61,8 @@ public class RobotFaceFromPlatform extends Assignment2ext {
      *
      * @param xCenter The x coordinate of the center of the circle.
      * @param yCenter The y coordinate of the center of the circle.
-     * @param radius The radius of the circle.
-     * @param color The color of the circle.
+     * @param radius  The radius of the circle.
+     * @param color   The color of the circle.
      */
     private void drawCenteredCircle(double xCenter, double yCenter,
                                     double radius, Color color) {
@@ -93,6 +94,6 @@ public class RobotFaceFromPlatform extends Assignment2ext {
      * @param y The y coordinate of the upper-left corner of the mouth.
      */
     private void addMouth(double x, double y) {
-        drawRectangle(x,y, MOUTH_WIDTH, MOUTH_HEIGHT, Color.WHITE);
+        drawRectangle(x, y, MOUTH_WIDTH, MOUTH_HEIGHT, Color.WHITE);
     }
 }
