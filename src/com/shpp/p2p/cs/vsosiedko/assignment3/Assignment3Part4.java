@@ -30,8 +30,8 @@ public class Assignment3Part4 extends Assignment3ext {
      * The bricks are drawn in red with black outlines.
      */
     private void createPyramid() {
-        // Calculate the initial width of the pyramid
-        int pyramidWidth = BRICK_WIDTH * BRICKS_IN_BASE;
+        // Calculate the initial width of the row
+        int rowWidth = BRICK_WIDTH * BRICKS_IN_BASE;
         // Set the initial number of bricks in the bottom row
         int numberOfBricks = BRICKS_IN_BASE;
 
@@ -39,10 +39,10 @@ public class Assignment3Part4 extends Assignment3ext {
         for (int i = 0; i < BRICKS_IN_BASE; i++) {
             // Draw all bricks in the current row
             for (int j = 0; j < numberOfBricks; j++) {
-                createRect((j * BRICK_WIDTH) + findXCenterForElement(pyramidWidth), (getHeight() - BRICK_HEIGHT) - (i * BRICK_HEIGHT), BRICK_WIDTH, BRICK_HEIGHT, Color.BLACK, Color.RED);
+                createRect((j * BRICK_WIDTH) + findXCenterForElement(rowWidth), (getHeight() - BRICK_HEIGHT) - (i * BRICK_HEIGHT), BRICK_WIDTH, BRICK_HEIGHT, Color.BLACK, Color.RED);
             }
             // Decrease the pyramid width for the next row
-            pyramidWidth -= BRICK_WIDTH;
+            rowWidth -= BRICK_WIDTH;
             // Decrease the number of bricks for the next row
             numberOfBricks -= 1;
 
