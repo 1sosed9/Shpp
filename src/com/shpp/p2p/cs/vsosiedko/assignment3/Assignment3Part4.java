@@ -24,11 +24,9 @@ public class Assignment3Part4 extends Assignment3ext {
 
     /**
      * Draws a pyramid consisting of rectangular bricks.
-     *
      * The pyramid is built from the bottom row to the top.
      * Each new row contains one fewer brick and is centered
      * relative to the previous row.
-     *
      * The bricks are drawn in red with black outlines.
      */
     private void createPyramid() {
