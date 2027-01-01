@@ -12,11 +12,11 @@ public class Assignment3Part3 extends TextProgram {
     /**
      * The base number used for exponentiation.
      */
-    private static final double BASE = 8;
+    private static final double BASE = 7;
     /**
      * The exponent to which the base number is raised.
      */
-    private static final double EXPONENT = -2.4;
+    private static final double EXPONENT = 4.4;
 
     @Override
     public void run() {
@@ -72,6 +72,19 @@ public class Assignment3Part3 extends TextProgram {
         return result;
     }
 
+    /**
+     * Calculates a number raised to a noninteger power by converting the exponent
+     * into a fraction and applying the corresponding root calculation.
+     *
+     * <p>For example, an exponent of 2.5 is converted into the fraction 5/2,
+     * so the calculation becomes the square root of the base raised to the fifth power.</p>
+     *
+     * @param base the base number
+     * @param exponent the noninteger exponent
+     * @param decimalPlaces the number of decimal places in the exponent,
+     *                      used to determine the denominator
+     * @return the result of raising the base to the given noninteger exponent
+     */
     private double getResultForNotIntPow(double base, double exponent, double decimalPlaces) {
         int multiplier = 10;
         int denominator = 10;
